@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us — Directions &amp; Enquiries | Pavisha Farm House</title>
     <meta name="description" content="Contact Pavisha Farm House directly by phone or WhatsApp at +91 90437 55123 for room availability, group stays, swimming pool access, and arrival directions.">
-    <link rel="icon" type="image/svg+xml" href="assets/brand/pavisha-favicon.svg">
+    <link rel="icon" type="image/png" href="assets/brand/pavisha-symbol.png">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/all.min.css">
@@ -45,7 +45,7 @@
     <main id="main-content">
         <section class="page-hero">
             <div class="page-hero-media">
-                <img src="assets/media/outside/2.jpeg" alt="Pavisha Farm House main gated entrance" fetchpriority="high">
+                <img src="assets/media/outside/1.jpeg" alt="Sunlit gated entrance driveway of Pavisha Farm House" fetchpriority="high">
             </div>
             <div class="page-hero-overlay"></div>
             <div class="container">
@@ -56,6 +56,12 @@
                     </ol>
                     <h1 class="page-hero-title">Contact</h1>
                 </div>
+            </div>
+            <div class="page-hero-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+                    <path d="M0,36 C240,84 480,84 720,44 C960,4 1200,4 1440,48 L1440,84 L0,84 Z" fill="currentColor"></path>
+                    <path d="M0,36 C240,84 480,84 720,44 C960,4 1200,4 1440,48" fill="none" stroke="#E8B808" stroke-width="3" vector-effect="non-scaling-stroke"></path>
+                </svg>
             </div>
         </section>
 
@@ -125,7 +131,7 @@
         <section class="register-section bg-sand">
             <div class="register-split">
                 <div class="register-image-pane">
-                    <img src="assets/media/outside/1.jpeg" alt="Sunlit driveway entrance leading to Pavisha Farm House" class="register-img" loading="lazy">
+                    <img src="assets/media/outside/night-villa-campfire.png" alt="Warm evening campfire and illuminated Pavisha Farm House" class="register-img" loading="lazy">
                 </div>
                 <div class="register-form-pane">
                     <div class="register-inner">
@@ -138,33 +144,25 @@
                                 <div class="col-12">
                                     <div class="form-group mb-0">
                                         <label for="cnt-name">Full Name *</label>
-                                        <input type="text" id="cnt-name" name="name" placeholder="Enter your name" required>
+                                        <input type="text" id="cnt-name" name="name" placeholder="Enter your full name" required>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-group mb-0">
                                         <label for="cnt-email">Email Address *</label>
-                                        <input type="email" id="cnt-email" name="email" placeholder="you@example.com" required>
+                                        <input type="email" id="cnt-email" name="email" placeholder="Enter your email address" required>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-group mb-0">
                                         <label for="cnt-phone">Phone Number *</label>
-                                        <div class="phone-input-wrap">
-                                            <select id="cnt-country-code" name="country_code" aria-label="Country code">
-                                                <option value="+91" selected>+91</option>
-                                                <option value="+1">+1</option>
-                                                <option value="+44">+44</option>
-                                                <option value="+65">+65</option>
-                                            </select>
-                                            <input type="tel" id="cnt-phone" name="phone" placeholder="98765 43210" required>
-                                        </div>
+                                        <input type="tel" id="cnt-phone" name="phone" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="Enter your phone number" required>
                                     </div>
                                 </div>
                                 <div class="col-12">
                                     <div class="form-group mb-0">
                                         <label for="cnt-message">Your Message</label>
-                                        <textarea id="cnt-message" name="message" placeholder="Ask about availability, group bookings, directions, or special arrangements..."></textarea>
+                                        <textarea id="cnt-message" name="message" placeholder="Enter your message"></textarea>
                                     </div>
                                 </div>
                                 <div class="col-12">

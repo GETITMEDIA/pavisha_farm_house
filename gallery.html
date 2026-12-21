@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gallery — Photos &amp; Videos | Pavisha Farm House</title>
     <meta name="description" content="Browse the full editorial gallery of Pavisha Farm House featuring exterior views, private swimming pool, Blue Rooms, Green Rooms, attached baths, and walkthrough videos.">
-    <link rel="icon" type="image/svg+xml" href="assets/brand/pavisha-favicon.svg">
+    <link rel="icon" type="image/png" href="assets/brand/pavisha-symbol.png">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/all.min.css">
@@ -44,7 +44,7 @@
 
     <main id="main-content">
         <!-- Page Hero -->
-        <section class="page-hero">
+        <section class="page-hero page-hero--next-forest">
             <div class="page-hero-media">
                 <img src="assets/media/outside/night-villa-campfire.png" alt="Night-lit Pavisha Farm House and cozy campfire gathering" fetchpriority="high">
             </div>
@@ -57,6 +57,12 @@
                     </ol>
                     <h1 class="page-hero-title">Gallery</h1>
                 </div>
+            </div>
+            <div class="page-hero-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+                    <path d="M0,36 C240,84 480,84 720,44 C960,4 1200,4 1440,48 L1440,84 L0,84 Z" fill="currentColor"></path>
+                    <path d="M0,36 C240,84 480,84 720,44 C960,4 1200,4 1440,48" fill="none" stroke="#E8B808" stroke-width="3" vector-effect="non-scaling-stroke"></path>
+                </svg>
             </div>
         </section>
 
@@ -284,6 +290,11 @@
                         <span class="pv-masonry-overlay"><span class="pv-masonry-cat">Guest Moments</span><span class="pv-masonry-caption">Group Celebration</span></span>
                     </button>
 
+                    <button type="button" class="pv-masonry-item" data-gallery-cat="campfire" data-lightbox-group="main-gallery" data-lightbox-src="assets/media/outside/Cozy%20South%20Asian%20BBQ%20Gathering.png" data-lightbox-cat="Campfire &amp; BBQ" data-lightbox-caption="Guests Grilling Together at the Outdoor BBQ">
+                        <img src="assets/media/outside/Cozy%20South%20Asian%20BBQ%20Gathering.png" alt="Guests enjoying live charcoal BBQ grilling under the shaded Pavisha porch" loading="lazy" decoding="async">
+                        <span class="pv-masonry-overlay"><span class="pv-masonry-cat">Campfire &amp; BBQ</span><span class="pv-masonry-caption">Live Courtyard BBQ</span></span>
+                    </button>
+
                     <button type="button" class="pv-masonry-item" data-gallery-cat="campfire" data-lightbox-group="main-gallery" data-lightbox-src="assets/media/outside/bbq-fish-seafood.png" data-lightbox-cat="Campfire &amp; BBQ" data-lightbox-caption="Live Charcoal Grilled Fish &amp; Prawns BBQ">
                         <img src="assets/media/outside/bbq-fish-seafood.png" alt="Fresh fish and prawns grilling over charcoal BBQ" loading="lazy" decoding="async">
                         <span class="pv-masonry-overlay"><span class="pv-masonry-cat">Campfire &amp; BBQ</span><span class="pv-masonry-caption">Fresh Seafood BBQ</span></span>
@@ -324,8 +335,13 @@
                         <span class="pv-masonry-overlay"><span class="pv-masonry-cat">Exterior &amp; Night</span><span class="pv-masonry-caption">Spacious Car Parking</span></span>
                     </button>
 
-                    <button type="button" class="pv-masonry-item" data-gallery-cat="pool" data-lightbox-group="main-gallery" data-lightbox-src="assets/media/outside/pool-family-swim.png" data-lightbox-cat="Swimming Pool" data-lightbox-caption="Family &amp; Kids Enjoying the Pool">
-                        <img src="assets/media/outside/pool-family-swim.png" alt="Family and children swimming in the Pavisha pool" loading="lazy" decoding="async">
+                    <button type="button" class="pv-masonry-item" data-gallery-cat="pool" data-lightbox-group="main-gallery" data-lightbox-src="assets/media/outside/Tropical%20Pool%20with%20Cascading%20Water.png" data-lightbox-cat="Swimming Pool" data-lightbox-caption="Freshwater Pool with Cascading Waterfall Jet">
+                        <img src="assets/media/outside/Tropical%20Pool%20with%20Cascading%20Water.png" alt="Freshwater swimming pool with cascading waterfall jet at Pavisha Farm House" loading="lazy" decoding="async">
+                        <span class="pv-masonry-overlay"><span class="pv-masonry-cat">Swimming Pool</span><span class="pv-masonry-caption">Cascading Pool Deck</span></span>
+                    </button>
+
+                    <button type="button" class="pv-masonry-item" data-gallery-cat="pool" data-lightbox-group="main-gallery" data-lightbox-src="assets/media/outside/Joyful%20Family%20Day%20at%20the%20Pool.png" data-lightbox-cat="Swimming Pool" data-lightbox-caption="Family &amp; Kids Enjoying the Pool">
+                        <img src="assets/media/outside/Joyful%20Family%20Day%20at%20the%20Pool.png" alt="Family and children swimming in the Pavisha pool" loading="lazy" decoding="async">
                         <span class="pv-masonry-overlay"><span class="pv-masonry-cat">Swimming Pool</span><span class="pv-masonry-caption">Family Swim Time</span></span>
                     </button>
 
@@ -358,14 +374,20 @@
         </section>
 
         <!-- Booking CTA -->
-        <section class="pv-cta-band" style="background-image: url('assets/media/outside/hero_image.png');">
+        <section class="pv-cta-band">
             <div class="container reveal" data-reveal="fade-up">
-                <span class="pv-eyebrow pv-eyebrow--light">See It Live</span>
-                <h2 class="section-title">Make These Mornings Yours</h2>
-                <p>Check open dates for your next family outing, weekend break, or group retreat at Pavisha Farm House.</p>
-                <div class="d-flex flex-wrap justify-content-center gap-3">
-                    <a href="reservasi.html" class="pv-btn pv-btn--gold">Book Your Stay <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    <a href="rooms.html" class="pv-btn pv-btn--ghost-light">Compare Rooms</a>
+                <div class="pv-cta-card">
+                    <div class="pv-cta-body">
+                        <h2 class="section-title">Make These Mornings Yours</h2>
+                        <p>Check open dates for your next family outing or weekend stay.</p>
+                        <div class="pv-cta-actions">
+                            <a href="reservasi.html" class="pv-btn pv-btn--gold">Book Your Stay <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                            <a href="rooms.html" class="pv-btn pv-btn--ghost-light">Compare Rooms</a>
+                        </div>
+                    </div>
+                    <div class="pv-cta-media">
+                        <img src="assets/media/outside/night-villa-campfire.png" alt="Evening campfire and golden villa at Pavisha Farm House" loading="lazy">
+                    </div>
                 </div>
             </div>
         </section>

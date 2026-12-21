@@ -388,6 +388,16 @@
                 parent.insertAdjacentElement('afterend', span);
             }
 
+            const phoneInput = form.querySelector('[name="phone"]');
+            if (phoneInput) {
+                phoneInput.addEventListener('input', () => {
+                    const digits = phoneInput.value.replace(/\D/g, '').slice(0, 10);
+                    if (phoneInput.value !== digits) {
+                        phoneInput.value = digits;
+                    }
+                });
+            }
+
             form.addEventListener('submit', (e) => {
                 e.preventDefault();
                 clearErrors();
@@ -420,8 +430,8 @@
                 }
 
                 const phoneDigits = phoneField ? phoneField.value.replace(/\D/g, '') : '';
-                if (phoneField && (phoneDigits.length < 7 || phoneDigits.length > 15)) {
-                    fail(phoneField, 'Please enter a valid phone number.');
+                if (phoneField && phoneDigits.length !== 10) {
+                    fail(phoneField, 'Please enter a valid 10-digit phone number.');
                 }
 
                 if (inField && !inField.value) {
@@ -447,7 +457,7 @@
                 }
 
                 const ref = 'PFH-' + String(Date.now()).slice(-6);
-                const fullPhone = (codeField ? codeField.value + ' ' : '') + (phoneField ? phoneField.value.trim() : '');
+                const fullPhone = phoneDigits || (phoneField ? phoneField.value.trim() : '');
                 const formLabel = form.getAttribute('data-form-label') || 'Stay Enquiry';
 
                 const summaryLines = [

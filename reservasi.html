@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reservation &amp; Booking Enquiry | Pavisha Farm House</title>
     <meta name="description" content="Book your stay at Pavisha Farm House. Submit your check-in and check-out dates, guest count, and Blue or Green Room preference for fast direct confirmation.">
-    <link rel="icon" type="image/svg+xml" href="assets/brand/pavisha-favicon.svg">
+    <link rel="icon" type="image/png" href="assets/brand/pavisha-symbol.png">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/all.min.css">
@@ -56,6 +56,12 @@
                     </ol>
                     <h1 class="page-hero-title">Reservation</h1>
                 </div>
+            </div>
+            <div class="page-hero-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+                    <path d="M0,36 C240,84 480,84 720,44 C960,4 1200,4 1440,48 L1440,84 L0,84 Z" fill="currentColor"></path>
+                    <path d="M0,36 C240,84 480,84 720,44 C960,4 1200,4 1440,48" fill="none" stroke="#E8B808" stroke-width="3" vector-effect="non-scaling-stroke"></path>
+                </svg>
             </div>
         </section>
 
@@ -114,28 +120,19 @@
                                     <div class="col-md-6">
                                         <div class="form-group mb-0">
                                             <label for="res-email">Email Address *</label>
-                                            <input type="email" id="res-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                                            <input type="email" id="res-email" name="email" placeholder="Enter your email address" autocomplete="email" required>
                                         </div>
                                     </div>
                                     <div class="col-md-6">
                                         <div class="form-group mb-0">
                                             <label for="res-phone">Phone Number *</label>
-                                            <div class="phone-input-wrap">
-                                                <select id="res-country-code" name="country_code" aria-label="Country code">
-                                                    <option value="+91" selected>+91</option>
-                                                    <option value="+1">+1</option>
-                                                    <option value="+44">+44</option>
-                                                    <option value="+65">+65</option>
-                                                    <option value="+971">+971</option>
-                                                </select>
-                                                <input type="tel" id="res-phone" name="phone" placeholder="98765 43210" autocomplete="tel" required>
-                                            </div>
+                                            <input type="tel" id="res-phone" name="phone" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="Enter your phone number" autocomplete="tel" required>
                                         </div>
                                     </div>
                                     <div class="col-md-6">
                                         <div class="form-group mb-0">
                                             <label for="res-guests">Number of Guests *</label>
-                                            <input type="number" id="res-guests" name="guests" min="1" max="40" value="2" required>
+                                            <input type="number" id="res-guests" name="guests" min="1" max="40" placeholder="Enter number of guests" required>
                                         </div>
                                     </div>
                                     <div class="col-md-6">
@@ -176,7 +173,7 @@
                                     <div class="col-12">
                                         <div class="form-group mb-0">
                                             <label for="res-message">Message / Special Requests</label>
-                                            <textarea id="res-message" name="message" placeholder="Let us know your expected arrival time, extra bedding requests, or celebration details..."></textarea>
+                                            <textarea id="res-message" name="message" placeholder="Enter your message or special requests"></textarea>
                                         </div>
                                     </div>
                                     <div class="col-12">

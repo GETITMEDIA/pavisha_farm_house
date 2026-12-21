@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pavisha Farm House — Luxury Private Farm-House Stay &amp; Pool Retreat</title>
     <meta name="description" content="Escape to Pavisha Farm House, a private luxury farm-house retreat featuring Deluxe Rooms (₹3,500), King Size Family Rooms (₹7,500), Master Group Stay Rooms (₹8,500), a sunlit swimming pool, and lush palm surroundings.">
-    <link rel="icon" type="image/svg+xml" href="assets/brand/pavisha-favicon.svg">
+    <link rel="icon" type="image/png" href="assets/brand/pavisha-symbol.png">
     <!-- Bootstrap CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <!-- Swiper CSS -->
@@ -266,18 +266,29 @@
         <!-- Facilities Split Section with Interactive Tabs -->
         <section id="facilities" class="facilities">
             <div class="facilities-split">
-                <!-- Left Side: Live Swimming Pool Video -->
+                <!-- Left Side: Dynamic Tab Media Showcase -->
                 <div class="facilities-image-pane reveal reveal-media" data-reveal="fade-right">
-                    <div class="pv-video-frame h-100 rounded-0 border-0 shadow-none" style="min-height: 460px;">
-                        <span class="pv-video-badge"><i class="fa-solid fa-circle" aria-hidden="true"></i> Live Pool View</span>
-                        <video class="facilities-video" data-pv-video muted loop playsinline preload="none" poster="assets/media/green-rooms/10.jpeg" aria-label="Freshwater swimming pool video at Pavisha Farm House">
-                            <source src="assets/media/video/swimming-pool.mp4" type="video/mp4">
-                            <img src="assets/media/green-rooms/10.jpeg" alt="Swimming pool at Pavisha Farm House" class="facilities-img">
-                        </video>
-                        <div class="pv-video-controls">
-                            <button type="button" class="pv-video-btn" data-video-toggle="play" aria-label="Pause video"><i class="fa-solid fa-pause"></i></button>
-                            <button type="button" class="pv-video-btn" data-video-toggle="mute" aria-label="Unmute video"><i class="fa-solid fa-volume-xmark"></i></button>
+                    <div id="media-pool" class="fac-media-slide active">
+                        <div class="pv-video-frame h-100 rounded-0 border-0 shadow-none">
+                            <span class="pv-video-badge"><i class="fa-solid fa-circle" aria-hidden="true"></i> Live Pool View</span>
+                            <video class="facilities-video" data-pv-video muted loop playsinline preload="none" poster="assets/media/outside/Tropical%20Pool%20with%20Cascading%20Water.png" aria-label="Freshwater swimming pool video at Pavisha Farm House">
+                                <source src="assets/media/video/swimming-pool.mp4" type="video/mp4">
+                                <img src="assets/media/outside/Tropical%20Pool%20with%20Cascading%20Water.png" alt="Swimming pool at Pavisha Farm House" class="facilities-img">
+                            </video>
+                            <div class="pv-video-controls">
+                                <button type="button" class="pv-video-btn" data-video-toggle="play" aria-label="Pause video"><i class="fa-solid fa-pause"></i></button>
+                                <button type="button" class="pv-video-btn" data-video-toggle="mute" aria-label="Unmute video"><i class="fa-solid fa-volume-xmark"></i></button>
+                            </div>
                         </div>
+                    </div>
+                    <div id="media-campfire" class="fac-media-slide">
+                        <img src="assets/media/outside/night-villa-campfire.png" alt="Evening campfire gathering in front of illuminated Pavisha Farm House" class="facilities-img" loading="lazy">
+                    </div>
+                    <div id="media-grounds" class="fac-media-slide">
+                        <img src="assets/media/outside/1.jpeg" alt="Sunlit gated entrance and spacious courtyard parking at Pavisha Farm House" class="facilities-img" loading="lazy">
+                    </div>
+                    <div id="media-interiors" class="fac-media-slide">
+                        <img src="assets/media/blue-rooms/7.jpeg" alt="Clean tiled interior of a Deluxe Room with A/C and TV" class="facilities-img" loading="lazy">
                     </div>
                 </div>
 
@@ -289,32 +300,28 @@
 
                         <div class="fac-tabs">
                             <ul class="fac-tabs-nav">
-                                <li class="fac-tabs-item active" data-target="#tab-pool">Swimming Pool</li>
-                                <li class="fac-tabs-item" data-target="#tab-campfire">Campfire &amp; BBQ</li>
-                                <li class="fac-tabs-item" data-target="#tab-grounds">Outdoor Spaces</li>
-                                <li class="fac-tabs-item" data-target="#tab-interiors">Interiors</li>
+                                <li class="fac-tabs-item active" data-target="#tab-pool" data-media="#media-pool">Swimming Pool</li>
+                                <li class="fac-tabs-item" data-target="#tab-campfire" data-media="#media-campfire">Campfire &amp; BBQ</li>
+                                <li class="fac-tabs-item" data-target="#tab-grounds" data-media="#media-grounds">Outdoor Spaces</li>
+                                <li class="fac-tabs-item" data-target="#tab-interiors" data-media="#media-interiors">Interiors</li>
                             </ul>
 
                             <div class="fac-tabs-content">
                                 <div id="tab-pool" class="fac-tab-pane active">
                                     <h3>Freshwater Swimming Pool</h3>
                                     <p>Step straight into a bright, clean pool with a refreshing waterfall jet, lush palm backdrop, stainless steel handrails, and poolside float rings for kids and adults alike.</p>
-                                    <img src="assets/media/outside/pool-overhead-view.png" alt="Overhead view of guests enjoying the swimming pool at Pavisha Farm House" class="img-fluid mt-3" loading="lazy">
                                 </div>
                                 <div id="tab-campfire" class="fac-tab-pane">
                                     <h3>Campfire Nights &amp; Live BBQ</h3>
                                     <p>Gather around a crackling evening campfire beneath the stars and enjoy live charcoal BBQ grilling with family and friends right inside the private courtyard.</p>
-                                    <img src="assets/media/outside/night-villa-campfire.png" alt="Evening campfire gathering in front of illuminated Pavisha Farm House" class="img-fluid mt-3" loading="lazy">
                                 </div>
                                 <div id="tab-grounds" class="fac-tab-pane">
                                     <h3>Spacious Courtyard &amp; Parking</h3>
                                     <p>Enjoy open courtyard space, shaded porch seating, and wide gated compound parking accommodating cars, SUVs, and group vehicles comfortably.</p>
-                                    <img src="assets/media/outside/courtyard-parking.png" alt="Multiple cars and SUVs parked comfortably inside Pavisha Farm House courtyard" class="img-fluid mt-3" loading="lazy">
                                 </div>
                                 <div id="tab-interiors" class="fac-tab-pane">
                                     <h3>Cool, Comfortable Interiors</h3>
                                     <p>Generously tiled rooms keep interiors cool throughout the day, paired with air conditioning, television, ceiling fans, crisp bedding, and attached hot-water bathrooms.</p>
-                                    <img src="assets/media/blue-rooms/7.jpeg" alt="Clean tiled interior of a Deluxe Room with A/C and TV" class="img-fluid mt-3" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -395,8 +402,8 @@
 
                     <div class="gallery-scroll-track">
                         <div class="gallery-scroll-card reveal" data-reveal="fade-up">
-                            <div class="gallery-scroll-media" role="button" tabindex="0" data-lightbox-group="home-gallery" data-lightbox-src="assets/media/outside/night-villa-front.png" data-lightbox-cat="Exterior" data-lightbox-caption="Golden Night View of Pavisha Farm House" aria-label="View night exterior photo full screen">
-                                <img src="assets/media/outside/night-villa-front.png" alt="Warmly illuminated night exterior of Pavisha Farm House" class="gallery-scroll-image" loading="lazy">
+                            <div class="gallery-scroll-media" role="button" tabindex="0" data-lightbox-group="home-gallery" data-lightbox-src="assets/media/outside/night-villa-campfire.png" data-lightbox-cat="Exterior" data-lightbox-caption="Night-Lit Farm House &amp; Evening Campfire" aria-label="View night exterior photo full screen">
+                                <img src="assets/media/outside/night-villa-campfire.png" alt="Evening campfire gathering in front of illuminated Pavisha Farm House" class="gallery-scroll-image" loading="lazy">
                             </div>
                             <div class="gallery-scroll-content">
                                 <span class="gallery-scroll-kicker">01 / Night Ambience</span>
@@ -406,8 +413,8 @@
                         </div>
 
                         <div class="gallery-scroll-card reveal delay-08" data-reveal="fade-up">
-                            <div class="gallery-scroll-media" role="button" tabindex="0" data-lightbox-group="home-gallery" data-lightbox-src="assets/media/outside/pool-family-swim.png" data-lightbox-cat="Swimming Pool" data-lightbox-caption="Family &amp; Kids Swimming in the Private Pool" aria-label="View swimming pool photo full screen">
-                                <img src="assets/media/outside/pool-family-swim.png" alt="Family and children swimming in the Pavisha pool" class="gallery-scroll-image" loading="lazy">
+                            <div class="gallery-scroll-media" role="button" tabindex="0" data-lightbox-group="home-gallery" data-lightbox-src="assets/media/outside/Joyful%20Family%20Day%20at%20the%20Pool.png" data-lightbox-cat="Swimming Pool" data-lightbox-caption="Family &amp; Kids Swimming in the Private Pool" aria-label="View swimming pool photo full screen">
+                                <img src="assets/media/outside/Joyful%20Family%20Day%20at%20the%20Pool.png" alt="Family and children swimming in the Pavisha pool" class="gallery-scroll-image" loading="lazy">
                             </div>
                             <div class="gallery-scroll-content">
                                 <span class="gallery-scroll-kicker">02 / Leisure</span>
@@ -447,10 +454,10 @@
             <div class="feature-gallery-scroll__sticky">
                 <div class="feature-gallery-scroll__slides">
                     <figure class="feature-gallery-scroll__slide is-active" data-feature-gallery-slide>
-                        <img src="assets/media/outside/night-balcony-glow.png" alt="Illuminated upper balcony and staircase at night" loading="lazy">
+                        <img src="assets/media/outside/hero_image.png" alt="Golden exterior of Pavisha Farm House surrounded by palms" loading="lazy">
                     </figure>
                     <figure class="feature-gallery-scroll__slide" data-feature-gallery-slide>
-                        <img src="assets/media/outside/bbq-fish-seafood.png" alt="Fresh seafood and tandoori outdoor charcoal BBQ" loading="lazy">
+                        <img src="assets/media/outside/pool-waterfall-deck.png" alt="Freshwater swimming pool with waterfall jet" loading="lazy">
                     </figure>
                     <figure class="feature-gallery-scroll__slide" data-feature-gallery-slide>
                         <img src="assets/media/blue-rooms/6.jpeg" alt="Air-conditioned Deluxe Room wooden double bed" loading="lazy">
@@ -479,7 +486,7 @@
                         <span class="feature-gallery-scroll__card-kicker" id="featureGalleryCardEyebrow">Estate</span>
                         <h2 class="feature-gallery-scroll__title" id="featureGalleryCardTitle">Night Balcony Glow</h2>
                         <div class="feature-gallery-scroll__card-media">
-                            <img id="featureGalleryCardImage" src="assets/media/outside/night-balcony-glow.png" alt="Pavisha Farm House night balcony">
+                            <img id="featureGalleryCardImage" src="assets/media/outside/hero_image.png" alt="Pavisha Farm House exterior">
                         </div>
                         <p class="feature-gallery-scroll__card-text" id="featureGalleryCardText">
                             Warm golden evening lights across the upper balcony and staircase.
@@ -715,15 +722,6 @@
                     <div class="col-lg-7 reveal" data-reveal="fade-left">
                         <div class="position-relative h-100 w-100 min-vh-50" style="min-height: 440px;">
                             <img src="assets/media/outside/hero_image.png" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Pavisha Farm House layout with villa, rooms, shaded gazebo, and palm trees" loading="lazy">
-                            <button type="button" class="map-marker map-marker-1 border-0" data-bs-toggle="tooltip" data-bs-placement="top" title="Main Villa: Upper &amp; ground-floor A/C Blue and Green Rooms with balcony access." aria-label="Main Villa highlight">
-                                <span class="fw-bold">1</span>
-                            </button>
-                            <button type="button" class="map-marker map-marker-2 border-0" data-bs-toggle="tooltip" data-bs-placement="top" title="Shaded Gazebo: Breezy red-curtained sit-out pavilion beside the courtyard." aria-label="Shaded Gazebo highlight">
-                                <span class="fw-bold">2</span>
-                            </button>
-                            <button type="button" class="map-marker map-marker-3 border-0" data-bs-toggle="tooltip" data-bs-placement="top" title="Courtyard &amp; Entry: Private open space connecting the main gate, parking, and pool area." aria-label="Courtyard and Entry highlight">
-                                <span class="fw-bold">3</span>
-                            </button>
                         </div>
                     </div>
                 </div>
@@ -731,14 +729,20 @@
         </section>
 
         <!-- Final Booking CTA Band -->
-        <section class="pv-cta-band" style="background-image: url('assets/media/outside/2.jpeg');">
+        <section class="pv-cta-band">
             <div class="container reveal" data-reveal="fade-up">
-                <span class="pv-eyebrow pv-eyebrow--light">Plan Your Retreat</span>
-                <h2 class="section-title">Ready for a Quiet Escape?</h2>
-                <p>Reserve your preferred dates directly with Pavisha Farm House for personal care, flexible group arrangements, and immediate confirmation support.</p>
-                <div class="d-flex flex-wrap justify-content-center gap-3">
-                    <a href="reservasi.html" class="pv-btn pv-btn--gold">Book Your Stay <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    <a href="tel:+919043755123" class="pv-btn pv-btn--ghost-light"><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 90437 55123</a>
+                <div class="pv-cta-card">
+                    <div class="pv-cta-body">
+                        <h2 class="section-title">Ready for a Quiet Escape?</h2>
+                        <p>Book your private farm-house stay directly with instant confirmation.</p>
+                        <div class="pv-cta-actions">
+                            <a href="reservasi.html" class="pv-btn pv-btn--gold">Book Your Stay <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                            <a href="tel:+919043755123" class="pv-btn pv-btn--ghost-light"><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 90437 55123</a>
+                        </div>
+                    </div>
+                    <div class="pv-cta-media">
+                        <img src="assets/media/outside/night-villa-campfire.png" alt="Evening campfire and warmly lit villa courtyard at Pavisha Farm House" loading="lazy">
+                    </div>
                 </div>
             </div>
         </section>
@@ -761,27 +765,19 @@
                                 <div class="col-12">
                                     <div class="form-group mb-0">
                                         <label for="home-name">Full Name</label>
-                                        <input type="text" id="home-name" name="name" placeholder="Enter your name" required>
+                                        <input type="text" id="home-name" name="name" placeholder="Enter your full name" required>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-group mb-0">
                                         <label for="home-email">Email Address</label>
-                                        <input type="email" id="home-email" name="email" placeholder="you@example.com" required>
+                                        <input type="email" id="home-email" name="email" placeholder="Enter your email address" required>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-group mb-0">
                                         <label for="home-phone">Phone Number</label>
-                                        <div class="phone-input-wrap">
-                                            <select id="home-country-code" name="country_code" aria-label="Country Code">
-                                                <option value="+91" selected>+91</option>
-                                                <option value="+1">+1</option>
-                                                <option value="+44">+44</option>
-                                                <option value="+65">+65</option>
-                                            </select>
-                                            <input type="tel" id="home-phone" name="phone" placeholder="98765 43210" required>
-                                        </div>
+                                        <input type="tel" id="home-phone" name="phone" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="Enter your phone number" required>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
@@ -799,7 +795,7 @@
                                 <div class="col-md-6">
                                     <div class="form-group mb-0">
                                         <label for="home-guests">Guests</label>
-                                        <input type="number" id="home-guests" name="guests" min="1" max="30" value="2" required>
+                                        <input type="number" id="home-guests" name="guests" min="1" max="30" placeholder="Enter number of guests" required>
                                     </div>
                                 </div>
                                 <div class="col-md-6">

@@ -536,10 +536,15 @@ $(document).ready(function () {
 
     $('.fac-tabs-item').on('click', function () {
         const target = $(this).data('target');
+        const mediaTarget = $(this).data('media');
         $('.fac-tabs-item').removeClass('active');
         $('.fac-tab-pane').removeClass('active');
         $(this).addClass('active');
         $(target).addClass('active');
+        if (mediaTarget) {
+            $('.fac-media-slide').removeClass('active');
+            $(mediaTarget).addClass('active');
+        }
     });
 
     $('.header-link, .header-register-btn, .hero-menu-link, .hero-action-pill, .footer-link, .header-logo').on('click', function (event) {
