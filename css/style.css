@@ -337,7 +337,7 @@ h1, h2, h3, h4, h5, h6 {
 .img-tall { height: 500px; object-fit: cover; }
 .img-medium { height: 280px; object-fit: cover; }
 .img-min-vh-50 { object-fit: cover; min-height: 50vh; }
-.bg-parallax-sustainability { background-image: linear-gradient(rgba(24,40,72,0.86), rgba(14,26,51,0.9)), url('../pavisha-farm-house_project_req/assets/outside/hero_image.png'); background-size: cover; background-position: center; background-attachment: fixed; }
+.bg-parallax-sustainability { background-image: linear-gradient(rgba(24,40,72,0.86), rgba(14,26,51,0.9)), url('../assets/media/outside/hero_image.png'); background-size: cover; background-position: center; background-attachment: fixed; }
 .w-80px { width: 80px; }
 .text-xs { font-size: 0.8rem; }
 .text-shadow-strong { text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
