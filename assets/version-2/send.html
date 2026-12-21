@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from on3-step.com/ombara/html/assets/version-2/send.php by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 19 Dec 2026 05:18:23 GMT -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>On3StepThemes – ThemeForest & CodeCanyon Author</title>
+  <meta name="description" content="On3StepThemes – Professional ThemeForest & CodeCanyon Author. Premium HTML, React, and UI templates." />
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background: #0b0f0e;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #ef4d24;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .brand img {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+    }
+
+    .brand h1 {
+      font-size: 24px;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .hero {
+      margin-top: 80px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #cfcfcf;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      margin-top: 15px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      border: 1px solid #ef4d24;
+      background: transparent;
+      color: #ffffff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn.primary {
+      background: #ef4d24;
+      color: #ffffff;
+    }
+
+    .btn.tf {
+      background: #82b440;
+      border-color: #82b440;
+      color: #ffffff;
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+    }
+
+    section {
+      margin-top: 100px;
+      padding: 60px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    section h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .contact-form {
+      max-width: 600px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.10), rgba(255,255,255,0.03));
+      padding: 30px;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+    }
+
+    .field {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 14px;
+      color: #cfcfcf;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #2a2f2e;
+      background: #0b0f0e;
+      color: #ffffff;
+      font-size: 14px;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    footer {
+      margin-top: 120px;
+      padding: 40px 20px;
+      text-align: center;
+      color: #777;
+      border-top: 1px solid #2a2f2e;
+    }
+
+    .top {
+      width: 100%;
+      background: linear-gradient(rgba(11,15,14,0.85), rgba(11,15,14,0.95)),
+        url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=2000&amp;q=80') center/cover no-repeat;
+      padding: 40px 0 100px;
+    }
+
+    .top-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .card-grid {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-block {
+      padding: 20px;
+    }
+
+    @media (max-width: 900px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        margin-top: 40px;
+      }
+
+      .hero h2 {
+        font-size: 32px;
+      }
+
+      section {
+        padding: 30px 20px;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="top">
+  <div class="top-inner">
+    <header>
+      <div class="brand">
+        <img src="../../../../../s3.envato.com/files/728868687/thumb.png" />
+        <h1>On3StepThemes</h1>
+      </div>
+      <nav class="links">
+        <a class="btn tf" href="https://themeforest.net/user/on3stepthemes/portfolio" target="_blank">ThemeForest</a>
+        <a class="btn tf" href="https://codecanyon.net/user/on3stepthemes/portfolio" target="_blank">CodeCanyon</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h2>Premium Themes & Templates for Modern Web Projects</h2>
+        <p>
+          I am a professional ThemeForest & CodeCanyon author creating clean, modern,
+          and high‑quality UI templates, HTML themes, and frontend solutions.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="https://themeforest.net/user/on3stepthemes/portfolio" target="_blank">View Portfolio</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div>
+        <p>
+          Focused on UI/UX quality, performance, and easy customization.
+          Trusted by buyers worldwide on Envato Market.
+        </p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="container">
+  <section class="main-card">
+    <div class="card-grid">
+
+      <div class="card-block">
+          <h3>About Me</h3>
+          <p>
+            On3StepThemes is an Envato author specialized in premium website templates,
+            landing pages, <strong>360° immersive panorama experiences</strong>, and creative UI kits. My goal is to help developers
+            and businesses launch faster with clean and well-structured code.
+          </p>
+        </div>
+
+      <!-- CONTACT -->
+      <div class="card-block" id="contact">
+        <h3>Contact Me</h3>
+
+        <form class="contact-form" id="contactForm">
+          <div class="field">
+            <label>Name</label>
+            <input type="text" name="name" required>
+          </div>
+
+          <div class="field">
+            <label>Email</label>
+            <input type="email" name="email" required>
+          </div>
+
+          <div class="field">
+            <label>Message</label>
+            <textarea name="message" required></textarea>
+          </div>
+
+          <button type="submit" class="btn primary">Send Message</button>
+          <p id="form-status" style="margin-top:15px;"></p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> On3StepThemes. All rights reserved.
+  </footer>
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const form = this;
+  const status = document.getElementById('form-status');
+  const formData = new FormData(form);
+
+  status.style.color = '#cfcfcf';
+  status.textContent = 'Sending...';
+
+  fetch('send.html', {
+    method: 'POST',
+    body: formData
+  })
+  .then(res => res.text())
+  .then(data => {
+    if (data.trim() === 'success') {
+      status.style.color = '#82b440';
+      status.textContent = 'Message sent successfully!';
+      form.reset();
+    } else {
+      status.style.color = '#ef4d24';
+      status.textContent = data;
+    }
+  })
+  .catch(() => {
+    status.style.color = '#ef4d24';
+    status.textContent = 'Error connecting to server.';
+  });
+});
+</script>
+
+</body>
+
+<!-- Mirrored from on3-step.com/ombara/html/assets/version-2/send.php by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 19 Dec 2026 05:18:23 GMT -->
+</html>

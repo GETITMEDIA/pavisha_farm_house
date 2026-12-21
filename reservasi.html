@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation &amp; Booking Enquiry | Pavisha Farm House</title>
+    <meta name="description" content="Book your stay at Pavisha Farm House. Submit your check-in and check-out dates, guest count, and Blue or Green Room preference for fast direct confirmation.">
+    <link rel="icon" type="image/svg+xml" href="assets/pavisha-favicon.svg">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pavisha-theme.css">
+</head>
+<body class="always-show-header page-static">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="header">
+        <nav class="navbar navbar-expand-lg header-nav" aria-label="Primary navigation">
+            <div class="container-fluid header-shell">
+                <a class="navbar-brand header-logo" href="index.html" aria-label="Pavisha Farm House Home">
+                    <span class="pv-logo-badge pv-logo-badge--nav">
+                        <img src="assets/pavisha-logo.png" alt="Pavisha Farm House Logo">
+                    </span>
+                </a>
+                <button class="navbar-toggler header-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavReservasi" aria-controls="navbarNavReservasi" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse header-collapse" id="navbarNavReservasi">
+                    <ul class="navbar-nav header-menu">
+                        <li class="nav-item"><a class="nav-link header-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link header-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link header-link" href="rooms.html">Rooms</a></li>
+                        <li class="nav-item"><a class="nav-link header-link" href="facilities.html">Amenities</a></li>
+                        <li class="nav-item"><a class="nav-link header-link" href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link header-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <a class="header-register-btn" href="reservasi.html">Book Now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="page-hero-media">
+                <img src="pavisha-farm-house_project_req/assets/outside/AL4_8WigM5jyIb2y8h4O-DFIAvqWqTIx.jpg" alt="Shaded stone seating porch and golden courtyard at Pavisha Farm House" fetchpriority="high">
+            </div>
+            <div class="page-hero-overlay"></div>
+            <div class="container">
+                <div class="page-hero-content">
+                    <ol class="page-breadcrumb justify-content-center" aria-label="Breadcrumb">
+                        <li><a href="index.html">Home</a></li>
+                        <li><span class="is-current">Reservation</span></li>
+                    </ol>
+                    <h1 class="page-hero-title">Reservation</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3-Step Flow -->
+        <section class="page-overview section-padding bg-cream">
+            <div class="container">
+                <div class="page-intro text-center reveal" data-reveal="fade-up">
+                    <span class="accent-text">Simple &amp; Personal</span>
+                    <h2 class="section-title">How Booking Works</h2>
+                    <p class="section-subtitle">No complicated portals — just three clear steps from enquiry to gated arrival.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 reveal" data-reveal="fade-up">
+                        <div class="reservation-panel">
+                            <span class="reservation-step-number">01</span>
+                            <h3>Submit Your Dates</h3>
+                            <p>Complete the enquiry form below with your check-in and check-out dates, guest count, and room preference.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 reveal delay-1" data-reveal="fade-up">
+                        <div class="reservation-panel">
+                            <span class="reservation-step-number">02</span>
+                            <h3>Confirm via WhatsApp or Call</h3>
+                            <p>Receive a validated booking reference and send your summary straight to +91 90437 55123 for instant availability check.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 reveal delay-2" data-reveal="fade-up">
+                        <div class="reservation-panel">
+                            <span class="reservation-step-number">03</span>
+                            <h3>Arrive &amp; Unwind</h3>
+                            <p>Get exact driving directions, park safely inside the gated compound, and step straight into your A/C room and pool retreat.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Full Reservation Form & Contact Sidebar -->
+        <section id="booking-form" class="section-padding bg-sand">
+            <div class="container">
+                <div class="row g-4 g-xl-5 align-items-start">
+                    <div class="col-lg-8 reveal" data-reveal="fade-up">
+                        <div class="p-4 p-md-5 rounded-4 shadow-sm" style="background: #FFFFFF; border: 1px solid var(--pv-linen);">
+                            <span class="accent-text text-start">Booking Enquiry</span>
+                            <h2 class="section-title text-start mb-2" style="font-size: clamp(2rem, 3.6vw, 2.9rem);">Tell Us About Your Stay</h2>
+                            <p class="mb-4">All fields marked required are validated automatically before generating your booking reference summary.</p>
+
+                            <form class="register-form" data-client-form="true" data-form-label="Reservation Enquiry" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-0">
+                                            <label for="res-name">Full Name *</label>
+                                            <input type="text" id="res-name" name="name" placeholder="Enter your full name" autocomplete="name" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-0">
+                                            <label for="res-email">Email Address *</label>
+                                            <input type="email" id="res-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-0">
+                                            <label for="res-phone">Phone Number *</label>
+                                            <div class="phone-input-wrap">
+                                                <select id="res-country-code" name="country_code" aria-label="Country code">
+                                                    <option value="+91" selected>+91</option>
+                                                    <option value="+1">+1</option>
+                                                    <option value="+44">+44</option>
+                                                    <option value="+65">+65</option>
+                                                    <option value="+971">+971</option>
+                                                </select>
+                                                <input type="tel" id="res-phone" name="phone" placeholder="98765 43210" autocomplete="tel" required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-0">
+                                            <label for="res-guests">Number of Guests *</label>
+                                            <input type="number" id="res-guests" name="guests" min="1" max="40" value="2" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-0">
+                                            <label for="res-checkin">Check-in Date *</label>
+                                            <input type="date" id="res-checkin" name="checkin" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-0">
+                                            <label for="res-checkout">Check-out Date *</label>
+                                            <input type="date" id="res-checkout" name="checkout" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-0">
+                                            <label for="res-room">Room Preference *</label>
+                                            <select id="res-room" name="room_preference">
+                                                <option value="Deluxe Room — ₹3,500">Deluxe Room — ₹3,500 (Adults / Couple)</option>
+                                                <option value="King Size Family Room — ₹7,500">King Size Family Room — ₹7,500 (Family)</option>
+                                                <option value="Master Group Stay Room — ₹8,500">Master Group Stay Room — ₹8,500 (Group Stay)</option>
+                                                <option value="Full Farm House / Group Stay">Full Farm House / Custom Group Stay</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-0">
+                                            <label for="res-package">Package (Optional)</label>
+                                            <select id="res-package" name="package_preference">
+                                                <option value="">Standard Direct Stay</option>
+                                                <option value="Weekend Farm Escape">Weekend Farm Escape</option>
+                                                <option value="Family &amp; Group Retreat">Family &amp; Group Retreat</option>
+                                                <option value="Extended Peaceful Stay">Extended Peaceful Stay</option>
+                                                <option value="Private Celebration Gathering">Private Celebration Gathering</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group mb-0">
+                                            <label for="res-message">Message / Special Requests</label>
+                                            <textarea id="res-message" name="message" placeholder="Let us know your expected arrival time, extra bedding requests, or celebration details..."></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group terms-group mb-2">
+                                            <label class="custom-checkbox">
+                                                <input type="checkbox" name="terms" required>
+                                                <span class="checkmark"></span>
+                                                <span class="checkbox-label">I confirm these details are accurate and agree to be contacted regarding availability.</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="register-submit-btn w-100">
+                                            Submit Reservation Enquiry
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+
+                            <div class="pv-form-confirmation" role="status" aria-live="polite">
+                                <h4>Enquiry Received — Ref <span data-confirm-ref></span></h4>
+                                <p class="mb-2">Thank you for choosing Pavisha Farm House. Your stay enquiry summary is ready below — tap WhatsApp to send it directly to our reservation desk for immediate confirmation.</p>
+                                <div class="pv-confirmation-summary"></div>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <a href="https://wa.me/919043755123" target="_blank" rel="noopener" class="pv-btn pv-btn--forest" data-confirm-whatsapp>
+                                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Send on WhatsApp
+                                    </a>
+                                    <a href="tel:+919043755123" class="pv-btn pv-btn--outline">
+                                        <i class="fa-solid fa-phone" aria-hidden="true"></i> Call +91 90437 55123
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact & Location Sidebar -->
+                    <aside class="col-lg-4 reveal delay-1" data-reveal="fade-up">
+                        <div class="contact-detail-card mb-4">
+                            <span class="pv-eyebrow">Direct Desk</span>
+                            <h3>Contact &amp; Location</h3>
+                            <p>Prefer speaking directly? Reach our team anytime to confirm dates, room combinations, or driving directions.</p>
+                            <ul class="page-detail-list mb-4">
+                                <li><strong>Phone:</strong> <a href="tel:+919043755123" class="text-decoration-none" style="color: var(--pv-forest);">+91 90437 55123</a></li>
+                                <li><strong>Location:</strong> No. 283, Old Auroville Road, Next to Prince Park, Karuvadikuppam, Puducherry, Kottakuppam, Tamil Nadu 605104</li>
+                                <li><strong>Parking:</strong> Free gated on-site parking</li>
+                                <li><strong>GSTIN:</strong> 33AMBPR9100R1ZP</li>
+                            </ul>
+                            <a href="https://wa.me/919043755123?text=Hello%20Pavisha%20Farm%20House%2C%20I%20would%20like%20to%20book%20a%20stay." target="_blank" rel="noopener" class="pv-btn pv-btn--forest w-100">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+
+                        <div class="rounded-4 overflow-hidden shadow-sm" style="border: 1px solid var(--pv-linen); background: #FFFFFF;">
+                            <img src="pavisha-farm-house_project_req/assets/outside/2.jpeg" alt="Pavisha Farm House main entrance gate" class="w-100 object-fit-cover" style="height: 220px;" loading="lazy">
+                            <div class="p-4">
+                                <h4 class="h5 mb-2">Look for Our Navy &amp; Gold Gate</h4>
+                                <p class="small mb-0">Easy driveway entry displaying the Pavisha Farm House sign, GST registration, and direct contact number.</p>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journal Teaser -->
+        <section class="journal-section section-padding bg-cream">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-5 reveal" data-reveal="fade-right">
+                        <span class="accent-text text-start">Before You Travel</span>
+                        <h2 class="section-title text-start">Preparing for a Smooth Arrival</h2>
+                        <p>A quick editorial checklist on sharing guest counts, arrival times, and bedding notes so your stay feels seamless from the moment the gate opens.</p>
+                        <a href="blog-reservation-detail.html" class="page-primary-link">Read Arrival Guide <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="col-lg-7 reveal delay-1" data-reveal="fade-left">
+                        <div class="journal-card">
+                            <div class="journal-card-media" style="aspect-ratio: 16/9;">
+                                <img src="pavisha-farm-house_project_req/assets/outside/1.jpeg" alt="Driveway approach to Pavisha Farm House" loading="lazy">
+                            </div>
+                            <div class="journal-card-body">
+                                <span class="journal-card-meta">Reservation / Editorial</span>
+                                <h3 class="journal-card-title">How Clear Details Create an Effortless Check-In</h3>
+                                <p class="journal-card-text">Simple notes shared before arrival make every family trip or group outing calmer and better prepared.</p>
+                                <a href="blog-reservation-detail.html" class="journal-card-link">Read article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-shell">
+                <div class="footer-brand">
+                    <div class="mb-3">
+                        <a href="index.html" class="pv-logo-badge pv-logo-badge--footer" aria-label="Pavisha Farm House">
+                            <img src="assets/pavisha-logo.png" alt="Pavisha Farm House">
+                        </a>
+                    </div>
+                    <p class="footer-text">A private luxury farm-house stay featuring air-conditioned Blue and Green Rooms, a sunlit freshwater swimming pool, calm palm surroundings, and secure gated parking.</p>
+                    <div class="footer-social-row">
+                        <a href="https://wa.me/919043755123?text=Hello%20Pavisha%20Farm%20House%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener" class="footer-social-btn" aria-label="WhatsApp Pavisha Farm House"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                        <a href="tel:+919043755123" class="footer-social-btn" aria-label="Call Pavisha Farm House"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-wrap">
+                    <div class="footer-links-group">
+                        <span class="footer-label">Explore</span>
+                        <a href="index.html" class="footer-link">Home</a>
+                        <a href="about.html" class="footer-link">About Us</a>
+                        <a href="rooms.html" class="footer-link">Rooms</a>
+                        <a href="facilities.html" class="footer-link">Amenities</a>
+                    </div>
+                    <div class="footer-links-group">
+                        <span class="footer-label">Plan</span>
+                        <a href="gallery.html" class="footer-link">Gallery</a>
+                        <a href="offer.html" class="footer-link">Offers</a>
+                        <a href="reservasi.html" class="footer-link">Reservation</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                    <div class="footer-links-group">
+                        <span class="footer-label">Contact</span>
+                        <a href="tel:+919043755123" class="footer-contact-item"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+91 90437 55123</span></a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Pavisha+Farm+House,+No.+283,+Old+Auroville+Road,+Next+to+Prince+Park,+Karuvadikuppam,+Puducherry,+Kottakuppam,+Tamil+Nadu+605104" target="_blank" rel="noopener" class="footer-contact-item" aria-label="Open Pavisha Farm House location in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>No. 283, Old Auroville Road, Next to Prince Park, Karuvadikuppam, Puducherry, Kottakuppam, Tamil Nadu 605104</span></a>
+                        <span class="footer-contact-item"><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Open 24 hours</span></span>
+                        <span class="footer-contact-item"><i class="fa-solid fa-file-shield" aria-hidden="true"></i><span>GSTIN: 33AMBPR9100R1ZP</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-meta">&copy; <span data-current-year>2026</span> Pavisha Farm House. All rights reserved.</span>
+                <span class="footer-meta">Proudly created with <a href="https://www.getitmediasolutions.com/" target="_blank" rel="noopener" class="footer-credit-link">GetIt Media Solutions</a></span>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!-- Floating WhatsApp Button (Desktop/Tablet) -->
+    <a href="https://wa.me/919043755123?text=Hello%20Pavisha%20Farm%20House%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener" class="pv-whatsapp-float" aria-label="Chat with Pavisha Farm House on WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        <span>WhatsApp</span>
+    </a>
+
+    <!-- Mobile Sticky Action Bar -->
+    <nav class="pv-mobile-bar" aria-label="Quick booking actions">
+        <a href="tel:+919043755123" class="pv-mobile-bar__call"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call</a>
+        <a href="https://wa.me/919043755123?text=Hello%20Pavisha%20Farm%20House%2C%20I%20would%20like%20to%20book%20a%20stay." target="_blank" rel="noopener" class="pv-mobile-bar__wa"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+        <a href="reservasi.html" class="pv-mobile-bar__book"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book Now</a>
+    </nav>
+
+    <button class="to-top" id="toTopBtn" type="button" aria-label="Back to top">
+        <span class="to-top-label" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
+        <span class="to-top-line"><span class="to-top-line-progress" id="toTopProgress"></span></span>
+    </button>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/lenis.min.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/pavisha.js"></script>
+</body>
+</html>
