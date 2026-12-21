@@ -421,19 +421,11 @@ textarea:focus-visible,
 }
 
 @media (max-width: 767px) {
-    .pv-whatsapp-float {
-        display: none;
-    }
     .pv-mobile-bar {
-        display: flex;
+        display: none !important;
     }
     body {
-        padding-bottom: 64px;
-    }
-    .to-top {
-        bottom: 76px !important;
-        left: 14px !important;
-        right: auto !important;
+        padding-bottom: 0;
     }
 }
 
@@ -779,8 +771,9 @@ textarea:focus-visible,
     background: rgba(14, 26, 51, 0.45);
 }
 
-.header-toggler-icon {
-    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28248, 248, 250, 0.96%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+.header-toggler-icon,
+.header-toggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28248, 248, 250, 0.98%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
     filter: none !important;
 }
 
@@ -789,8 +782,9 @@ textarea:focus-visible,
     background: rgba(24, 40, 72, 0.5);
 }
 
-.header.scrolled .header-toggler-icon {
-    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28248, 248, 250, 0.96%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+.header.scrolled .header-toggler-icon,
+.header.scrolled .header-toggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28248, 248, 250, 0.98%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
     filter: none !important;
 }
 
@@ -801,20 +795,28 @@ textarea:focus-visible,
         box-shadow: 0 10px 28px rgba(10, 18, 36, 0.3);
     }
     .header-toggler {
-        border-color: rgba(245, 204, 48, 0.42) !important;
-        background: rgba(24, 40, 72, 0.55) !important;
+        border-color: rgba(245, 204, 48, 0.55) !important;
+        background: rgba(24, 40, 72, 0.72) !important;
     }
-    .header-toggler-icon {
-        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28248, 248, 250, 0.96%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+    .header-toggler-icon,
+    .header-toggler .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28248, 248, 250, 0.98%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
     }
     .header-collapse {
-        padding: 1rem 0 0.5rem;
+        position: static;
+        top: auto;
+        left: auto;
+        width: 100%;
+        background: transparent;
+        box-shadow: none;
+        padding: 0.9rem 0 1.15rem;
         text-align: center;
-        border-top: 1px solid rgba(245, 204, 48, 0.2);
-        margin-top: 0.75rem;
+        border-top: 1px solid rgba(245, 204, 48, 0.22);
+        margin-top: 0.65rem;
     }
     .header-menu {
-        gap: 0.25rem;
+        gap: 0.15rem;
+        margin-bottom: 0.75rem;
     }
     .header-link {
         color: rgba(248, 248, 250, 0.95) !important;
@@ -3339,32 +3341,756 @@ a.footer-contact-item:hover {
 }
 
 /* ==========================================================================
-   16. MOBILE POLISH
+   16. COMPLETE RESPONSIVE OPTIMIZATION (DESKTOP, TABLET & MOBILE)
    ========================================================================== */
-@media (max-width: 767px) {
-    .hero-center-content--simple {
-        padding: 0 16px;
-        bottom: 2rem;
+
+/* Global overflow safety & fluid media defaults */
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+main,
+main > section {
+    overflow-x: clip;
+}
+
+.blog-detail-panel,
+.blog-detail-sidebar,
+.blog-detail-content,
+.blog-detail-media-block,
+.blog-detail-gallery {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.blog-detail-gallery {
+    overflow: hidden;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+/* Large Desktop refinement (1440px – 1920px+) */
+@media (min-width: 1440px) {
+    .facilities-inner,
+    .register-inner {
+        max-width: 640px;
     }
+
+    .pv-cta-card {
+        max-width: 1240px;
+        margin-inline: auto;
+    }
+}
+
+/* Tablet Landscape & Compact Desktop (992px – 1199px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .header-nav {
+        padding-top: 0.7rem;
+        padding-bottom: 0.7rem;
+    }
+
+    .footer-shell {
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr);
+        gap: 2.25rem;
+    }
+
+    .footer-links-wrap {
+        grid-template-columns: minmax(90px, 0.75fr) minmax(90px, 0.75fr) minmax(180px, 1.4fr);
+        gap: 1.25rem 1.35rem;
+    }
+
+    .usp-highlights-item {
+        padding: 2.6rem 1.4rem;
+        min-height: 230px;
+    }
+
+    .usp-highlights-item:nth-child(even) {
+        padding: 3rem 1.5rem 2rem;
+    }
+
+    .page-info-card {
+        padding: 2.65rem 1.35rem;
+        min-height: 270px;
+    }
+
+    .pv-home-room-body {
+        padding: 1.15rem 1.15rem 1.25rem;
+    }
+
+    .pv-home-room-actions .pv-btn {
+        font-size: 0.68rem;
+        padding: 0 10px;
+    }
+}
+
+/* Tablet Portrait & Small Laptop (768px – 991.98px) */
+@media (max-width: 991.98px) {
+    /* Mobile/Tablet Header Drawer */
+    .header-collapse {
+        max-height: calc(100svh - 76px);
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .header-menu .nav-item {
+        width: 100%;
+    }
+
+    .header-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 8px 18px !important;
+        width: 100%;
+    }
+
+    .header-register-btn {
+        min-height: 44px;
+        padding: 0 24px;
+        width: min(240px, 100%);
+    }
+
+    /* Page Hero Banner on Tablet */
+    .page-hero {
+        min-height: clamp(320px, 42vh, 420px);
+        padding: 120px 0 86px;
+    }
+
+    /* About Grid: balanced 2-column on Tablet */
+    .about-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.35rem;
+    }
+
+    .about-grid > .about-item:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        max-width: 520px;
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    /* Facilities Split: ensure media pane never collapses when stacked */
+    .facilities-split {
+        flex-direction: column;
+    }
+
+    .facilities-image-pane {
+        flex: none;
+        width: 100%;
+        height: 360px;
+        min-height: 360px !important;
+    }
+
+    .facilities-content-pane {
+        flex: none;
+        width: 100%;
+        padding: 2.75rem 1.75rem;
+    }
+
+    .facilities-inner {
+        max-width: 680px;
+        margin-inline: auto;
+    }
+
+    /* Register Split on Tablet */
+    .register-split {
+        flex-direction: column;
+    }
+
+    .register-image-pane {
+        flex: none;
+        width: 100%;
+        height: 320px;
+        min-height: 320px;
+    }
+
+    .register-form-pane {
+        flex: none;
+        width: 100%;
+        padding: 3rem 1.75rem;
+    }
+
+    .register-inner {
+        max-width: 640px;
+        margin-inline: auto;
+    }
+
+    /* USP Highlights on Tablet */
+    .usp-highlights-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.35rem;
+    }
+
+    /* Info Cards on Tablet */
+    .page-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.35rem;
+    }
+
+    .page-info-grid > .page-info-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        max-width: 440px;
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    /* Blog Detail Hero */
+    .blog-detail-hero {
+        padding-top: 112px;
+    }
+
+    .blog-detail-layout {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    /* Footer on Tablet: stack brand above 3-col links cleanly */
+    .footer-shell {
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+    }
+
+    .footer-text {
+        max-width: 560px;
+    }
+
+    .footer-links-wrap {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 0.85fr) minmax(0, 1.35fr);
+        gap: 1.5rem;
+    }
+}
+
+/* Mobile Devices (<= 767.98px) — Simple, Clean, Compact & Lightweight */
+@media (max-width: 767.98px) {
+    body {
+        font-size: 15px;
+        line-height: 1.62;
+    }
+
+    .section-padding {
+        padding: 3rem 0 !important;
+    }
+
+    /* Mobile Typography Scale */
+    .accent-text {
+        font-size: clamp(1.35rem, 5.2vw, 1.65rem);
+        margin-bottom: 0.2rem;
+    }
+
+    .section-title {
+        font-size: clamp(1.35rem, 5.5vw, 1.65rem);
+        line-height: 1.18;
+        margin-bottom: 0.7rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.92rem;
+        line-height: 1.6;
+        margin-top: 0.45rem;
+    }
+
+    .pv-eyebrow {
+        font-size: 0.68rem;
+        letter-spacing: 0.16em;
+    }
+
+    /* Header & Logo on Mobile */
+    .header-nav {
+        padding-top: 0.6rem;
+        padding-bottom: 0.6rem;
+    }
+
+    .pv-logo-badge--nav img {
+        height: 26px;
+        max-width: 185px;
+    }
+
+    .header-toggler {
+        min-width: 44px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Home Hero — Clean, Proportionate Mobile Experience */
+    .hero {
+        min-height: min(84svh, 640px);
+    }
+
+    .hero-center-content--simple {
+        width: 100%;
+        padding: 0 18px;
+        bottom: 1.75rem;
+    }
+
+    .hero-center-content--simple .hero-headline,
+    .hero-headline {
+        font-size: clamp(1.65rem, 7vw, 2.15rem);
+        line-height: 1.12;
+        margin-bottom: 0.55rem;
+    }
+
+    .hero-center-content--simple .hero-main-subtitle,
+    .hero-main-subtitle {
+        font-size: 0.92rem;
+        line-height: 1.55;
+        margin-bottom: 1.15rem;
+    }
+
     .hero-cta-group {
         flex-direction: column;
         width: 100%;
+        gap: 0.65rem;
+        margin-bottom: 0.5rem;
     }
+
     .hero-cta-group .pv-btn {
-        width: min(300px, 100%);
+        width: min(290px, 100%);
     }
+
+    /* Inner Page Banner on Mobile */
+    .page-hero {
+        min-height: clamp(235px, 34vh, 295px);
+        padding: 104px 0 64px;
+    }
+
+    .page-hero-title {
+        font-size: clamp(1.55rem, 6.2vw, 2rem);
+        line-height: 1.18;
+    }
+
+    .page-breadcrumb {
+        font-size: 0.72rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .page-hero-wave svg {
+        height: 34px;
+    }
+
+    /* Touch-Friendly Buttons (>= 44px target height) */
+    .pv-btn,
+    .register-submit-btn {
+        min-height: 44px;
+        font-size: 0.74rem;
+    }
+
+    /* About Grid: clean single column */
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .about-grid > .about-item:last-child:nth-child(odd) {
+        max-width: none;
+    }
+
+    .about-text {
+        padding: 1.15rem 1.2rem 1.3rem;
+    }
+
+    .about-text h3 {
+        font-size: 1.22rem;
+    }
+
+    /* USP Highlights & Page Info Cards: clean rounded cards on mobile for readability & compactness */
+    .usp-highlights-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.9rem;
+        filter: none;
+    }
+
+    .usp-highlights-item,
+    .usp-highlights-item:nth-child(even) {
+        clip-path: none;
+        border-radius: 16px;
+        border: 1px solid var(--pv-linen);
+        box-shadow: 0 8px 20px rgba(14, 26, 51, 0.06);
+        min-height: auto;
+        padding: 1.25rem 0.9rem;
+        gap: 0.65rem;
+    }
+
+    .usp-highlights-item p {
+        font-size: 0.84rem;
+        line-height: 1.35;
+        max-width: none;
+    }
+
+    .usp-highlights-icon,
+    .usp-highlights-item:nth-child(even) .usp-highlights-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 1rem;
+    }
+
+    .page-info-grid {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+    }
+
+    .page-info-card,
+    .page-info-grid > .page-info-card:nth-child(even),
+    .row > div:nth-child(even) .page-info-card {
+        clip-path: none;
+        border-radius: 16px;
+        border: 1px solid var(--pv-linen);
+        border-top: 3px solid var(--pv-gold);
+        min-height: auto;
+        padding: 1.5rem 1.25rem;
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    .page-info-card .offer-card-cta {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .offer-card,
+    .contact-detail-card,
+    .reservation-panel {
+        clip-path: none;
+        border-radius: 16px;
+        padding: 1.4rem 1.2rem;
+    }
+
+    .offer-card h3,
+    .contact-detail-card h3,
+    .reservation-panel h3,
+    .page-info-card h3 {
+        font-size: 1.28rem;
+    }
+
+    .offer-card-price {
+        font-size: 1.55rem;
+    }
+
+    /* Facilities Split & Tabs on Mobile */
+    .facilities-image-pane {
+        height: 250px;
+        min-height: 250px !important;
+    }
+
+    .facilities-content-pane {
+        padding: 2rem 1.15rem;
+    }
+
+    .fac-tabs-nav {
+        gap: 0.35rem 0.85rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .fac-tabs-item {
+        font-size: 0.76rem;
+        padding: 8px 2px 10px;
+        min-height: 40px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .fac-tab-pane h3 {
+        font-size: 1.32rem;
+        margin-top: 1rem;
+    }
+
+    .fac-tab-pane p {
+        font-size: 0.92rem;
+    }
+
+    /* Home Room Cards & Rooms Page */
+    .pv-home-room-body {
+        padding: 1.15rem 1.15rem 1.25rem;
+    }
+
+    .pv-home-room-body h3 {
+        font-size: 1.2rem;
+    }
+
+    .pv-home-room-actions .pv-btn {
+        min-height: 44px;
+    }
+
     .pv-room-stat-row {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.45rem;
         text-align: center;
     }
-    .register-form .phone-input-wrap {
-        grid-template-columns: 84px minmax(0, 1fr);
+
+    .pv-room-stat strong {
+        font-size: 1.08rem;
     }
+
+    .pv-room-stat span {
+        font-size: 0.65rem;
+        letter-spacing: 0.08em;
+    }
+
+    .pv-room-slider .swiper-button-next,
+    .pv-room-slider .swiper-button-prev {
+        width: 38px;
+        height: 38px;
+    }
+
+    /* Video Showcase & Itinerary Cards */
+    .pv-video-frame--square {
+        aspect-ratio: 4 / 3;
+    }
+
+    .itinerary-card .card-img-top {
+        height: 205px;
+    }
+
+    /* Testimonials */
+    .pv-testimonial-card {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .pv-testimonial-quote {
+        font-size: 1.05rem;
+        margin: 0.75rem 0 1.15rem;
+    }
+
+    /* Location Map / Property Image Block */
+    #location .min-vh-50 {
+        min-height: 280px !important;
+        height: 280px !important;
+    }
+
+    /* CTA Band Card on Mobile */
+    .pv-cta-band {
+        padding: 2.25rem 0;
+    }
+
+    .pv-cta-card {
+        border-radius: 18px;
+    }
+
+    .pv-cta-media {
+        min-height: 200px;
+        max-height: 225px;
+    }
+
+    .pv-cta-body {
+        padding: 1.5rem 1.2rem;
+    }
+
+    .pv-cta-body .section-title {
+        font-size: clamp(1.32rem, 5.2vw, 1.6rem);
+    }
+
+    .pv-cta-body p {
+        font-size: 0.9rem;
+        margin-bottom: 1.15rem;
+    }
+
+    .pv-cta-actions {
+        width: 100%;
+        flex-direction: column;
+        gap: 0.65rem;
+    }
+
+    .pv-cta-actions .pv-btn {
+        width: 100%;
+    }
+
+    /* Register / Enquiry Split & Forms */
+    .register-image-pane {
+        height: 230px;
+        min-height: 230px;
+    }
+
+    .register-form-pane {
+        padding: 2.25rem 1.15rem;
+    }
+
+    .register-form input[type="text"],
+    .register-form input[type="email"],
+    .register-form input[type="tel"],
+    .register-form input[type="date"],
+    .register-form input[type="number"],
+    .register-form select {
+        font-size: 16px; /* Prevents iOS Safari auto-zoom on focus */
+    }
+
+    /* Gallery Filters, Masonry & Lightbox */
+    .pv-filter-bar {
+        gap: 0.45rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .pv-filter-btn {
+        padding: 8px 14px;
+        min-height: 40px;
+        font-size: 0.7rem;
+        letter-spacing: 0.08em;
+    }
+
+    .pv-masonry {
+        column-count: 2;
+        column-gap: 0.75rem;
+    }
+
+    .pv-masonry-item {
+        margin-bottom: 0.75rem;
+    }
+
+    .pv-masonry-overlay {
+        padding: 0.85rem;
+    }
+
+    .pv-masonry-caption {
+        font-size: 0.95rem;
+    }
+
+    .pv-lightbox-media {
+        width: 94vw;
+        height: min(56vh, 420px);
+    }
+
+    .pv-lightbox-bar {
+        width: 94vw;
+        padding-bottom: 62px;
+    }
+
+    .pv-lightbox-caption {
+        font-size: 1.05rem;
+    }
+
+    .pv-lightbox-close {
+        top: 14px;
+        right: 14px;
+    }
+
+    .pv-lightbox-prev {
+        left: 16px;
+        bottom: 16px;
+    }
+
+    .pv-lightbox-next {
+        right: 16px;
+        bottom: 16px;
+    }
+
+    /* Blog Detail on Mobile */
+    .blog-detail-hero {
+        padding-top: 98px;
+    }
+
+    .blog-detail-panel,
+    .blog-detail-sidebar {
+        padding: 1.35rem 1.15rem;
+    }
+
+    /* Footer on Mobile — Clean spacing + room for FABs */
+    .footer {
+        padding: 2.75rem 0 5rem;
+    }
+
+    .footer-shell {
+        gap: 2rem;
+    }
+
+    .footer-links-wrap {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem 1rem;
+    }
+
+    .footer-links-wrap > .footer-links-group:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.55rem;
+        margin-top: 1.75rem;
+        font-size: 0.82rem;
+    }
+
+    .footer-social-btn {
+        width: 44px;
+        height: 44px;
+    }
+
+    /* Floating Action Buttons — Clean Corner FABs (No Bottom Bar) */
+    .to-top {
+        left: 14px !important;
+        right: auto !important;
+        bottom: 16px !important;
+        width: 44px;
+        height: 44px;
+    }
+
+    .pv-whatsapp-float {
+        display: inline-flex !important;
+        right: 14px;
+        left: auto;
+        bottom: 16px;
+        width: 48px;
+        height: 48px;
+    }
+
     .pv-ticker-card {
         width: 190px;
         height: 126px;
     }
+
     .bg-parallax-sustainability {
         background-attachment: scroll;
+    }
+}
+
+/* Compact Phones (320px – 430px) */
+@media (max-width: 430px) {
+    .pv-logo-badge--nav img {
+        height: 23px;
+        max-width: 162px;
+    }
+
+    .section-padding {
+        padding: 2.5rem 0 !important;
+    }
+
+    .usp-highlights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .usp-highlights-item,
+    .usp-highlights-item:nth-child(even) {
+        flex-direction: row;
+        text-align: left;
+        justify-content: flex-start;
+        padding: 0.95rem 1rem;
+        gap: 0.85rem;
+    }
+
+    .pv-home-room-actions {
+        flex-direction: column;
+    }
+
+    .pv-masonry {
+        column-count: 1;
+    }
+
+    .pv-room-stat-row {
+        grid-template-columns: 1fr;
+        text-align: left;
+        gap: 0.55rem;
+    }
+
+    .pv-room-stat {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.5rem;
     }
 }
