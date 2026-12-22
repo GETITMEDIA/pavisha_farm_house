@@ -1220,31 +1220,181 @@ textarea:focus-visible,
     }
 }
 
-.about-item {
+/* About Page — Our Story Editorial Stats & Aligned Collage */
+.pv-story-copy {
+    color: var(--pv-muted);
+    font-size: 0.97rem;
+    line-height: 1.72;
+    margin-bottom: 1rem;
+}
+
+.pv-story-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.75rem;
+}
+
+.pv-story-stat {
     background: #FFFFFF;
-    border: 1px solid var(--pv-linen);
-    border-radius: var(--pv-radius-lg);
-    overflow: hidden;
-    box-shadow: var(--pv-shadow-soft);
+    border: 1px solid rgba(24, 40, 72, 0.1);
+    border-top: 3px solid var(--pv-gold);
+    border-radius: 14px;
+    padding: 1.1rem 0.85rem;
+    text-align: center;
+    box-shadow: 0 10px 26px rgba(14, 26, 51, 0.06);
     display: flex;
     flex-direction: column;
-    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.pv-story-stat:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(14, 26, 51, 0.11);
+    border-color: rgba(232, 184, 8, 0.55);
+}
+
+.pv-story-stat-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(232, 184, 8, 0.14);
+    color: var(--pv-forest);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    margin-bottom: 0.25rem;
+}
+
+.pv-story-stat strong {
+    font-family: var(--font-heading);
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--pv-forest);
+    line-height: 1.1;
+}
+
+.pv-story-stat > span:last-child {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--pv-muted);
+    white-space: nowrap;
+}
+
+/* Clean Unobstructed Bento Collage (Top 16:9 Featured + 2 Balanced 4:3 Below) */
+.pv-story-collage {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.pv-story-photo {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 14px 34px rgba(14, 26, 51, 0.11);
+    background: var(--pv-forest-deep);
+    transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+}
+
+.pv-story-photo:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 44px rgba(14, 26, 51, 0.17);
+    border-color: rgba(232, 184, 8, 0.65);
+}
+
+.pv-story-photo--main {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9;
+}
+
+.pv-story-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pv-story-photo:hover img {
+    transform: scale(1.05);
+}
+
+@media (max-width: 575.98px) {
+    .pv-story-stats {
+        grid-template-columns: 1fr;
+        gap: 0.7rem;
+    }
+
+    .pv-story-stat {
+        flex-direction: row;
+        justify-content: flex-start;
+        text-align: left;
+        gap: 0.85rem;
+        padding: 0.9rem 1rem;
+    }
+
+    .pv-story-stat-icon {
+        margin-bottom: 0;
+        flex-shrink: 0;
+    }
+
+    .pv-story-stat strong {
+        font-size: 1.3rem;
+        min-width: 68px;
+    }
+
+    .pv-story-collage {
+        gap: 10px;
+    }
+
+    .pv-story-photo {
+        border-radius: 14px;
+    }
+}
+
+/* Welcome Cards — Borderless Arch-Framed Editorial Gallery */
+.about-item {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    overflow: visible;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.35s ease;
 }
 
 .about-item:hover {
     transform: translateY(-6px);
-    box-shadow: var(--pv-shadow-elevated);
-    border-color: rgba(232, 184, 8, 0.55);
 }
 
 .about-img-wrapper {
     width: 100%;
     height: auto !important;
     margin-bottom: 0 !important;
-    border-radius: 0;
-    box-shadow: none;
+    border-radius: 180px 180px 22px 22px;
+    border: 3px solid #FFFFFF;
+    box-shadow: 0 18px 40px rgba(14, 26, 51, 0.12);
     aspect-ratio: 4 / 3;
     overflow: hidden;
+    transition: border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.about-item:hover .about-img-wrapper {
+    border-color: rgba(232, 184, 8, 0.72);
+    box-shadow: 0 24px 48px rgba(14, 26, 51, 0.18);
 }
 
 .about-img {
@@ -1260,20 +1410,40 @@ textarea:focus-visible,
 }
 
 .about-text {
-    padding: 1.45rem 1.5rem 1.65rem;
+    padding: 1.35rem 0.75rem 0.25rem;
+    max-width: 340px;
 }
 
 .about-text h3 {
     color: var(--pv-forest);
-    font-size: 1.45rem;
+    font-size: 1.38rem;
     font-weight: 700;
     margin-top: 0;
-    margin-bottom: 0.45rem;
+    margin-bottom: 0.65rem;
+    position: relative;
+    padding-bottom: 0.6rem;
+}
+
+.about-text h3::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 36px;
+    height: 2px;
+    background: var(--pv-gold);
+    transition: width 0.3s ease;
+}
+
+.about-item:hover .about-text h3::after {
+    width: 62px;
 }
 
 .about-text p {
     color: var(--pv-muted);
-    font-size: 0.94rem;
+    font-size: 0.93rem;
+    line-height: 1.6;
     margin-bottom: 0;
 }
 
@@ -1640,6 +1810,8 @@ textarea:focus-visible,
 
 .gallery-scroll-title {
     color: var(--pv-forest);
+    font-size: clamp(1.25rem, 1.9vw, 1.55rem);
+    line-height: 1.22;
 }
 
 .feature-gallery-section {
@@ -1659,6 +1831,8 @@ textarea:focus-visible,
 
 .feature-gallery-scroll__title {
     color: var(--pv-forest);
+    font-size: clamp(1.4rem, 2.2vw, 1.9rem) !important;
+    line-height: 1.18;
 }
 
 .feature-gallery-scroll__card-text {
@@ -1779,31 +1953,52 @@ textarea:focus-visible,
     margin-left: 2px;
 }
 
-/* Clean Home Room Cards (Full Visible Image + Simple Text Below, Zero Overflow) */
+/* Home Room Cards — Full-Bleed Luxury Overlay Showcase Cards */
 .pv-home-room-card {
-    background: #FFFFFF;
-    border: 1px solid var(--pv-linen);
-    border-radius: var(--pv-radius-lg);
+    position: relative;
+    border-radius: 22px;
     overflow: hidden;
-    box-shadow: var(--pv-shadow-soft);
+    background: var(--pv-forest-deep);
+    border: 1px solid rgba(232, 184, 8, 0.28);
+    box-shadow: 0 20px 44px rgba(14, 26, 51, 0.16);
+    aspect-ratio: 4 / 5;
+    min-height: 390px;
     height: 100%;
     display: flex;
     flex-direction: column;
-    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    justify-content: flex-end;
+    transition: transform 0.38s ease, box-shadow 0.38s ease, border-color 0.38s ease;
 }
 
 .pv-home-room-card:hover {
-    transform: translateY(-6px);
-    box-shadow: var(--pv-shadow-elevated);
-    border-color: rgba(232, 184, 8, 0.55);
+    transform: translateY(-7px);
+    box-shadow: 0 28px 56px rgba(14, 26, 51, 0.26);
+    border-color: rgba(245, 204, 48, 0.72);
 }
 
 .pv-home-room-media {
-    position: relative;
+    position: absolute;
+    inset: 0;
     width: 100%;
-    aspect-ratio: 4 / 3;
+    height: 100%;
+    aspect-ratio: auto;
     overflow: hidden;
     background: var(--pv-forest-deep);
+}
+
+.pv-home-room-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(14, 26, 51, 0.12) 0%,
+        rgba(14, 26, 51, 0.18) 42%,
+        rgba(14, 26, 51, 0.84) 76%,
+        rgba(10, 18, 36, 0.96) 100%
+    );
+    pointer-events: none;
+    z-index: 1;
 }
 
 .pv-home-room-media img {
@@ -1812,54 +2007,58 @@ textarea:focus-visible,
     object-fit: cover;
     object-position: center;
     display: block;
-    transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .pv-home-room-card:hover .pv-home-room-media img {
-    transform: scale(1.05);
+    transform: scale(1.07);
 }
 
 .pv-home-room-price {
     position: absolute;
-    top: 14px;
-    right: 14px;
-    z-index: 2;
-    padding: 6px 14px;
+    top: 16px;
+    right: 16px;
+    z-index: 3;
+    padding: 7px 16px;
     border-radius: 999px;
-    background: rgba(14, 26, 51, 0.9);
-    border: 1px solid rgba(245, 204, 48, 0.65);
-    color: var(--pv-gold-soft);
+    background: linear-gradient(135deg, #F5CC30 0%, #E8B808 100%);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    color: var(--pv-forest-deep);
     font-family: var(--font-heading);
-    font-size: 1.05rem;
-    font-weight: 700;
+    font-size: 1.08rem;
+    font-weight: 800;
     line-height: 1.1;
     white-space: nowrap;
+    box-shadow: 0 8px 20px rgba(10, 18, 36, 0.35);
 }
 
 .pv-home-room-body {
-    padding: 1.35rem 1.4rem 1.45rem;
+    position: relative;
+    z-index: 2;
+    padding: 1.5rem 1.45rem 1.45rem;
     display: flex;
     flex-direction: column;
-    flex: 1;
+    flex: 0 0 auto;
 }
 
 .pv-home-room-body h3 {
-    font-size: 1.35rem;
+    font-size: 1.45rem;
     font-weight: 700;
-    color: var(--pv-forest);
-    margin: 0 0 0.35rem;
-    line-height: 1.25;
+    color: #FFFFFF;
+    margin: 0 0 0.3rem;
+    line-height: 1.2;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
 }
 
 .pv-home-room-body p {
     font-size: 0.9rem;
-    color: var(--pv-muted);
-    margin: 0 0 1.2rem;
-    line-height: 1.5;
+    color: rgba(248, 248, 250, 0.85);
+    margin: 0 0 1.15rem;
+    line-height: 1.45;
 }
 
 .pv-home-room-actions {
-    margin-top: auto;
+    margin-top: 0;
     display: flex;
     gap: 0.65rem;
 }
@@ -1870,6 +2069,30 @@ textarea:focus-visible,
     padding: 0 12px;
     font-size: 0.72rem;
     letter-spacing: 0.1em;
+}
+
+.pv-home-room-actions .pv-btn--outline {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.5);
+    color: #FFFFFF;
+    backdrop-filter: blur(6px);
+}
+
+.pv-home-room-actions .pv-btn--outline:hover {
+    background: #FFFFFF;
+    border-color: #FFFFFF;
+    color: var(--pv-forest-deep);
+}
+
+.pv-home-room-actions .pv-btn--forest {
+    background: linear-gradient(135deg, #F5CC30 0%, #E8B808 100%);
+    border-color: transparent;
+    color: var(--pv-forest-deep);
+}
+
+.pv-home-room-actions .pv-btn--forest:hover {
+    background: #FFE066;
+    color: var(--pv-forest-deep);
 }
 
 .pv-room-slider .swiper-slide img {
@@ -2283,51 +2506,184 @@ textarea:focus-visible,
 /* ==========================================================================
    12. ITINERARY, OFFERS, TESTIMONIALS, INNER PAGES & FORMS
    ========================================================================== */
+/* Itinerary Cards — Left Gold Accent Strip + Inset Rounded Photo */
 .itinerary-card {
     background: #FFFFFF;
-    border: 1px solid var(--pv-linen) !important;
-    border-radius: var(--pv-radius-md) !important;
+    border: 1px solid rgba(24, 40, 72, 0.08) !important;
+    border-left: 4px solid var(--pv-gold) !important;
+    border-radius: 6px 20px 20px 6px !important;
+    padding: 14px 14px 4px;
     overflow: hidden;
-    box-shadow: var(--pv-shadow-soft) !important;
+    box-shadow: 0 14px 34px rgba(14, 26, 51, 0.07) !important;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.itinerary-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 46px rgba(14, 26, 51, 0.13) !important;
+    border-left-color: var(--pv-forest) !important;
 }
 
 .itinerary-card .card-img-top {
-    border-radius: 0 !important;
-    height: 240px;
+    border-radius: 12px !important;
+    height: 215px;
     object-fit: cover;
     transition: transform 0.65s ease;
 }
 
 .itinerary-card:hover .card-img-top {
-    transform: scale(1.06);
+    transform: scale(1.04);
 }
 
-.offer-card,
-.contact-detail-card,
-.reservation-panel,
-.page-info-card {
+.itinerary-card .card-body {
+    padding: 1.15rem 0.5rem 1.25rem !important;
+}
+
+.itinerary-card .pv-eyebrow {
+    display: inline-flex;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: rgba(232, 184, 8, 0.14);
+    color: var(--pv-forest);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    margin-bottom: 0.65rem;
+}
+
+/* Offer Cards — Boutique Stay Pass / Ticket Design */
+.offer-card {
+    position: relative;
     background: #FFFFFF;
-    border: 1px solid var(--pv-linen);
-    border-top: 3px solid var(--pv-gold);
-    border-radius: 0;
-    clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px);
-    padding: clamp(1.75rem, 3vw, 2.5rem);
-    box-shadow: var(--pv-shadow-soft);
+    border: 1px solid rgba(24, 40, 72, 0.14);
+    border-top: 4px solid var(--pv-gold);
+    border-radius: 18px;
+    padding: clamp(1.65rem, 2.8vw, 2.25rem);
+    box-shadow: 0 14px 36px rgba(14, 26, 51, 0.07);
     height: 100%;
     display: flex;
     flex-direction: column;
     transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
+.offer-card .offer-feature-list {
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.15rem;
+    border-bottom: 1.5px dashed rgba(24, 40, 72, 0.16);
+}
+
+.offer-card--featured .offer-feature-list {
+    border-bottom-color: rgba(245, 204, 48, 0.35);
+}
+
+/* Contact Detail Cards — Sleek Bottom-Gold Architectural Tiles */
+.contact-detail-card {
+    background: #FFFFFF;
+    border: 1px solid var(--pv-linen);
+    border-bottom: 4px solid var(--pv-gold);
+    border-radius: 16px;
+    padding: clamp(1.6rem, 2.6vw, 2.15rem);
+    box-shadow: 0 10px 28px rgba(14, 26, 51, 0.06);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+}
+
+.pv-contact-card {
+    align-items: center;
+    text-align: center;
+    padding: 2rem 1.5rem 1.75rem;
+}
+
+.pv-contact-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #1B2D52 0%, #0E1A33 100%);
+    color: var(--pv-gold-soft);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    margin-bottom: 1.15rem;
+    box-shadow: 0 10px 22px rgba(14, 26, 51, 0.16);
+    transition: transform 0.28s ease, background 0.28s ease, color 0.28s ease;
+}
+
+.pv-contact-icon--wa {
+    background: linear-gradient(135deg, #1D8A4E 0%, #157347 100%);
+    color: #FFFFFF;
+}
+
+.pv-contact-card:hover .pv-contact-icon {
+    transform: scale(1.08) translateY(-2px);
+}
+
+.pv-contact-card h3 {
+    font-size: 1.22rem !important;
+    font-weight: 700;
+    color: var(--pv-forest);
+    margin: 0 0 0.55rem;
+    white-space: nowrap;
+}
+
+.pv-contact-card p {
+    font-size: 0.9rem;
+    line-height: 1.58;
+    color: var(--pv-muted);
+    margin: 0 0 1.35rem;
+    flex: 1;
+}
+
+.pv-contact-card .offer-card-cta {
+    margin: auto auto 0;
+}
+
+.pv-contact-gst {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(232, 184, 8, 0.12);
+    border: 1px solid rgba(232, 184, 8, 0.35);
+    color: var(--pv-forest);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+}
+
+/* Reservation Panel — Clean Elevated Navy-Topped Sheet */
+.reservation-panel {
+    background: #FFFFFF;
+    border: 1px solid rgba(24, 40, 72, 0.11);
+    border-top: 5px solid var(--pv-forest);
+    border-radius: 22px;
+    padding: clamp(1.75rem, 3.2vw, 2.6rem);
+    box-shadow: 0 22px 54px rgba(14, 26, 51, 0.09);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
 /* Full Hexagon & Pentagon Container Shapes for Info Cards */
 .page-info-card {
+    background: #FFFFFF;
     border: none;
+    border-radius: 0;
     clip-path: polygon(50% 0%, 100% 13%, 100% 87%, 50% 100%, 0% 87%, 0% 13%);
     padding: 3.1rem 1.85rem;
+    box-shadow: var(--pv-shadow-soft);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
     min-height: 290px;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
 .page-info-grid > .page-info-card:nth-child(even),
@@ -2483,25 +2839,51 @@ textarea:focus-visible,
     color: #0E1A33;
 }
 
-/* Testimonials */
+/* Testimonials — Asymmetric Quote Cards with Oversized Gold Watermark */
 .pv-testimonial-card {
-    background: #FFFFFF;
-    border: 1px solid var(--pv-linen);
-    border-radius: var(--pv-radius-lg);
-    padding: 2.2rem 2rem;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(160deg, #FFFFFF 0%, #F4F6FA 100%);
+    border: 1px solid rgba(24, 40, 72, 0.1);
+    border-top: 3px solid rgba(232, 184, 8, 0.6);
+    border-radius: 28px 8px 28px 8px;
+    padding: 2.15rem 1.95rem 1.95rem;
     height: 100%;
-    box-shadow: var(--pv-shadow-soft);
+    box-shadow: 0 14px 34px rgba(14, 26, 51, 0.06);
     display: flex;
     flex-direction: column;
+    transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+}
+
+.pv-testimonial-card::before {
+    content: "\201D";
+    position: absolute;
+    top: -12px;
+    right: 18px;
+    font-family: Georgia, serif;
+    font-size: 6.5rem;
+    line-height: 1;
+    color: rgba(232, 184, 8, 0.18);
+    pointer-events: none;
+}
+
+.pv-testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 22px 44px rgba(14, 26, 51, 0.11);
+    border-color: rgba(232, 184, 8, 0.6);
 }
 
 .pv-testimonial-quote {
+    position: relative;
+    z-index: 1;
     font-family: var(--font-heading);
-    font-size: 1.32rem;
+    font-size: 1.18rem;
     font-style: italic;
-    line-height: 1.5;
+    line-height: 1.6;
     color: var(--pv-forest);
-    margin: 1rem 0 1.5rem;
+    margin: 1rem 0 1.4rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(24, 40, 72, 0.1);
     flex: 1;
 }
 
@@ -2583,9 +2965,8 @@ textarea:focus-visible,
     background: linear-gradient(
         180deg,
         rgba(14, 26, 51, 0.62) 0%,
-        rgba(14, 26, 51, 0.28) 28%,
-        rgba(14, 26, 51, 0) 55%,
-        rgba(14, 26, 51, 0) 100%
+        rgba(14, 26, 51, 0.34) 45%,
+        rgba(14, 26, 51, 0.42) 100%
     );
 }
 
@@ -3807,12 +4188,17 @@ iframe {
     }
 
     /* Home Room Cards & Rooms Page */
+    .pv-home-room-card {
+        aspect-ratio: auto;
+        min-height: 310px;
+    }
+
     .pv-home-room-body {
-        padding: 1.15rem 1.15rem 1.25rem;
+        padding: 1.25rem 1.15rem 1.2rem;
     }
 
     .pv-home-room-body h3 {
-        font-size: 1.2rem;
+        font-size: 1.25rem;
     }
 
     .pv-home-room-actions .pv-btn {

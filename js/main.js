@@ -828,18 +828,7 @@ $(function () {
 
     const handleScrollEffects = (scrollY = window.scrollY) => {
         if (heroMask) {
-            const scrollDistance = window.innerHeight * 0.9;
-            if (scrollY <= 0) {
-                $heroMask.css('clip-path', 'inset(0% 0% 0% 0%)');
-            } else if (scrollY < scrollDistance) {
-                const progress = scrollY / scrollDistance;
-                const eased = Math.pow(progress, 0.9);
-                const insetV = 20 * eased;
-                const insetH = 3 * eased;
-                $heroMask.css('clip-path', `inset(${insetV}% ${insetH}% ${insetV}% ${insetH}%)`);
-            } else {
-                $heroMask.css('clip-path', 'inset(20% 3% 20% 3%)');
-            }
+            $heroMask.css('clip-path', 'none');
         }
 
         $parallaxElements.each(function () {
