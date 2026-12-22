@@ -57,6 +57,11 @@
                 loop: true,
                 speed: reducedMotion ? 0 : 650,
                 spaceBetween: 0,
+                autoplay: reducedMotion ? false : {
+                    delay: 3000,
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true
+                },
                 navigation: {
                     nextEl: mainEl.querySelector('.swiper-button-next'),
                     prevEl: mainEl.querySelector('.swiper-button-prev')
