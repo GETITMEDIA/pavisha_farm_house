@@ -1,5 +1,5 @@
 /* ================================================== */
-/* PAVISHA FARM HOUSE - MAIN.JS (Built on template)   */
+/* PAVISHA FARM HOUSE PONDICHERRY - MAIN.JS (Built on template)   */
 /* ================================================== */
 /* TABLE OF CONTENTS
    ==================================================

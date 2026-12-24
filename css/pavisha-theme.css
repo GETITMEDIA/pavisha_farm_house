@@ -264,15 +264,15 @@ textarea:focus-visible,
 
 .pv-logo-badge--nav img {
     display: block;
-    height: clamp(28px, 2.4vw, 40px);
+    height: clamp(36px, 3.1vw, 52px);
     width: auto;
-    max-width: clamp(210px, 22vw, 340px);
+    max-width: clamp(200px, 22vw, 320px);
     object-fit: contain;
     filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.4));
 }
 
 .header.scrolled .pv-logo-badge--nav img {
-    height: clamp(26px, 2.1vw, 36px);
+    height: clamp(32px, 2.7vw, 46px);
     filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
 }
 
@@ -559,7 +559,17 @@ textarea:focus-visible,
     text-transform: uppercase;
     color: #ffffff;
     margin: 0;
+    text-align: center;
     animation: pvCaptionFade 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.preloader-caption-sub {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.32em;
+    color: var(--pv-gold-soft);
 }
 
 @keyframes pvSymbolEnter {
@@ -876,8 +886,8 @@ textarea:focus-visible,
     }
 
     .pv-logo-badge--nav img {
-        height: 28px;
-        max-width: 195px;
+        height: 40px;
+        max-width: 245px;
         filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
     }
 }
@@ -890,8 +900,8 @@ textarea:focus-visible,
     }
 
     .pv-logo-badge--nav img {
-        height: 30px;
-        max-width: 190px;
+        height: 42px;
+        max-width: 255px;
     }
 
     .header-register-btn {
@@ -4043,8 +4053,8 @@ iframe {
     }
 
     .pv-logo-badge--nav img {
-        height: 26px;
-        max-width: 185px;
+        height: 38px;
+        max-width: 235px;
     }
 
     .header-toggler {
@@ -4493,8 +4503,8 @@ iframe {
 /* Compact Phones (320px – 430px) */
 @media (max-width: 430px) {
     .pv-logo-badge--nav img {
-        height: 23px;
-        max-width: 162px;
+        height: 34px;
+        max-width: 215px;
     }
 
     .section-padding {

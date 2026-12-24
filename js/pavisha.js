@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PAVISHA FARM HOUSE — INTERACTIVE FEATURES
+   PAVISHA FARM HOUSE PONDICHERRY — INTERACTIVE FEATURES
    - Active navigation state
    - Accessible Lightbox (keyboard, touch, focus restore, Lenis pause)
    - Gallery category filter
@@ -210,8 +210,8 @@
             activeIndex = (index + activeItems.length) % activeItems.length;
             const item = activeItems[activeIndex];
             imgEl.src = item.getAttribute('data-lightbox-src') || '';
-            imgEl.alt = item.getAttribute('data-lightbox-caption') || 'Pavisha Farm House photo';
-            catEl.textContent = item.getAttribute('data-lightbox-cat') || 'Pavisha Farm House';
+            imgEl.alt = item.getAttribute('data-lightbox-caption') || 'Pavisha Farm House Pondicherry photo';
+            catEl.textContent = item.getAttribute('data-lightbox-cat') || 'Pavisha Farm House Pondicherry';
             captionEl.textContent = item.getAttribute('data-lightbox-caption') || '';
             counterEl.textContent = `${String(activeIndex + 1).padStart(2, '0')} / ${String(activeItems.length).padStart(2, '0')}`;
         }
@@ -488,7 +488,7 @@
                     summaryLines.push(`Message: ${msgField.value.trim()}`);
                 }
 
-                const waText = encodeURIComponent(`Hello Pavisha Farm House,\nI'd like to enquire (${formLabel}):\n\n` + summaryLines.join('\n'));
+                const waText = encodeURIComponent(`Hello Pavisha Farm House Pondicherry,\nI'd like to enquire (${formLabel}):\n\n` + summaryLines.join('\n'));
                 const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
 
                 if (confirmBox) {
