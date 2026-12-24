@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PAVISHA FARM HOUSE — INTERACTIVE FEATURES
+   PAVISHA FARM HOUSE PONDICHERRY — INTERACTIVE FEATURES
    - Active navigation state
    - Accessible Lightbox (keyboard, touch, focus restore, Lenis pause)
    - Gallery category filter
@@ -57,6 +57,11 @@
                 loop: true,
                 speed: reducedMotion ? 0 : 650,
                 spaceBetween: 0,
+                autoplay: reducedMotion ? false : {
+                    delay: 3000,
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true
+                },
                 navigation: {
                     nextEl: mainEl.querySelector('.swiper-button-next'),
                     prevEl: mainEl.querySelector('.swiper-button-prev')
@@ -205,8 +210,8 @@
             activeIndex = (index + activeItems.length) % activeItems.length;
             const item = activeItems[activeIndex];
             imgEl.src = item.getAttribute('data-lightbox-src') || '';
-            imgEl.alt = item.getAttribute('data-lightbox-caption') || 'Pavisha Farm House photo';
-            catEl.textContent = item.getAttribute('data-lightbox-cat') || 'Pavisha Farm House';
+            imgEl.alt = item.getAttribute('data-lightbox-caption') || 'Pavisha Farm House Pondicherry photo';
+            catEl.textContent = item.getAttribute('data-lightbox-cat') || 'Pavisha Farm House Pondicherry';
             captionEl.textContent = item.getAttribute('data-lightbox-caption') || '';
             counterEl.textContent = `${String(activeIndex + 1).padStart(2, '0')} / ${String(activeItems.length).padStart(2, '0')}`;
         }
@@ -388,6 +393,16 @@
                 parent.insertAdjacentElement('afterend', span);
             }
 
+            const phoneInput = form.querySelector('[name="phone"]');
+            if (phoneInput) {
+                phoneInput.addEventListener('input', () => {
+                    const digits = phoneInput.value.replace(/\D/g, '').slice(0, 10);
+                    if (phoneInput.value !== digits) {
+                        phoneInput.value = digits;
+                    }
+                });
+            }
+
             form.addEventListener('submit', (e) => {
                 e.preventDefault();
                 clearErrors();
@@ -420,8 +435,8 @@
                 }
 
                 const phoneDigits = phoneField ? phoneField.value.replace(/\D/g, '') : '';
-                if (phoneField && (phoneDigits.length < 7 || phoneDigits.length > 15)) {
-                    fail(phoneField, 'Please enter a valid phone number.');
+                if (phoneField && phoneDigits.length !== 10) {
+                    fail(phoneField, 'Please enter a valid 10-digit phone number.');
                 }
 
                 if (inField && !inField.value) {
@@ -447,7 +462,7 @@
                 }
 
                 const ref = 'PFH-' + String(Date.now()).slice(-6);
-                const fullPhone = (codeField ? codeField.value + ' ' : '') + (phoneField ? phoneField.value.trim() : '');
+                const fullPhone = phoneDigits || (phoneField ? phoneField.value.trim() : '');
                 const formLabel = form.getAttribute('data-form-label') || 'Stay Enquiry';
 
                 const summaryLines = [
@@ -473,7 +488,7 @@
                     summaryLines.push(`Message: ${msgField.value.trim()}`);
                 }
 
-                const waText = encodeURIComponent(`Hello Pavisha Farm House,\nI'd like to enquire (${formLabel}):\n\n` + summaryLines.join('\n'));
+                const waText = encodeURIComponent(`Hello Pavisha Farm House Pondicherry,\nI'd like to enquire (${formLabel}):\n\n` + summaryLines.join('\n'));
                 const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
 
                 if (confirmBox) {
